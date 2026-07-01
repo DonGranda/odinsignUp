@@ -1,0 +1,147 @@
+:root{
+    --primary-color: #596D48;
+    --secondary-color: #E5E7EB;
+    --font-size-m: 25px;
+    --font-size-xl: 80px;
+    --font-size-sm: 18px;
+
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    /* font-size: var(--font-size-m); */
+}
+
+
+.main-container{
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+.left-container{
+    background-color: #d7d3d3;
+    color: white;
+    width: 800px;
+    height: 100%;
+    background-image: url('./images/leaves.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  
+}
+
+.odin-text{
+    font-family: 'Odin Font', sans-serif;
+    font-size: var(--font-size-xl);
+    color: white;
+    text-shadow: 2px 2px 4px #000000;
+   
+}
+
+.odin{
+   width: 100%;
+   height: 15%;
+   display: flex;
+   flex-direction: row; 
+   align-items: center;
+   justify-content: center;
+   margin-top:  12rem;
+   /* padding-top: 10rem; */
+   /* flex: 1 auto; */
+   background-color: rgba(0, 0, 0, .5);
+
+
+
+}
+
+.odin-logo img{
+
+    width: 6rem;
+    height: 7rem;
+    
+}
+
+.right-container{
+
+    padding: 10rem 6rem 0px 2rem;
+    background-color: rgba(249, 250, 251);
+    width: 100%;
+
+}
+
+.row1,.row2,.row3{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    padding: 10px;
+
+}
+
+.odin-text{
+    font-size: var(--font-size-xl);
+}
+
+.top-container,p{
+    font-size: var(--font-size-m);
+}
+
+.top-container p {
+    margin-top: 20px ;
+}
+
+
+
+.form-content p{
+    padding-top: 100px;
+}
+
+
+input:focus:user-invalid {
+  box-shadow: 0 0 5px 1px red;
+}
+
+input:focus:user-valid {
+box-shadow: 0 0 5px 1px dodgerblue;
+
+}
+
+a {
+    color: #596D48;
+}
+
+input[type="submit"]{
+
+    padding: 10px;
+    background-color: #596D48;
+    border-radius: 10px;
+    color:white;
+    border: solid 1px #596D48; 
+    font-weight: 700;
+    width: 180px;
+    font-size: 13px;
+
+    
+}
+
+
+
+input{
+    width: 12rem;
+    padding: 3px;
+
+
+}
+
+.submit{
+    padding-top: 30px;
+}
+   
+@font-face {
+    font-family: 'Odin Font';
+    src: url(./fonts/Norsebold.otf) format('opentype');
+}
